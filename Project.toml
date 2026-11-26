@@ -1,0 +1,13 @@
+name = "BrowserAlphaMatting"
+uuid = "7d94a8e2-5c31-4b8e-9a42-3e81f06c92d4"
+authors = ["Islam Ayoub <info@utilvo.com>"]
+version = "0.1.0"
+
+[compat]
+julia = "1.6"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
