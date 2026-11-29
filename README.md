@@ -2,8 +2,6 @@
 
 Pure Julia implementation of cubic Hermite soft-ramp alpha matting, stabilized foreground color-spill decontamination along semi-transparent boundary bands, and NEMA DICOM PS3.3 Section 10.7 anisotropic pixel-spacing Euclidean caliper geometry.
 
-Reference specification: https://utilvo.com/background-remover
-
 ## Installation
 
 ```julia
